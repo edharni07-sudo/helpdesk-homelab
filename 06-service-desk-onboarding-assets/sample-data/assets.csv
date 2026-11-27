@@ -1,0 +1,11 @@
+asset_tag,type,model,serial,assigned_to,status,purchase_date,warranty_end,status_since
+LT-1001,Laptop,Dell Latitude 5440,DL5440A1,priya.patel@lab.example,assigned,2024-01-15,2027-01-15,2024-01-20
+LT-1002,Laptop,Dell Latitude 5440,DL5440A2,john.smith@lab.example,assigned,2023-12-10,2026-12-20,2023-12-15
+LT-1003,Laptop,Lenovo ThinkPad T14,LNT14B07,raj.singh@lab.example,assigned,2023-11-01,2026-11-30,2023-11-05
+LT-1004,Laptop,Lenovo ThinkPad T14,LNT14B08,olivia.martin@lab.example,assigned,2025-03-02,2028-03-02,2025-03-05
+LT-1005,Laptop,Apple MacBook Air M3,MBA3C221,sarah.thompson@lab.example,assigned,2025-06-10,2026-06-10,2025-06-12
+LT-1006,Laptop,Dell Latitude 5440,DL5440A6,,in_stock,2025-09-01,2028-09-01,2025-09-01
+LT-1007,Laptop,Lenovo ThinkPad T14,LNT14B11,,in_stock,2025-09-01,2028-09-01,2025-09-01
+LT-1008,Laptop,Dell Latitude 5440,DL5440A8,daniel.nguyen@lab.example,repair,2024-05-05,2027-05-05,2026-11-02
+LT-1009,Laptop,Lenovo ThinkPad T14,LNT14B12,jacob.morin@lab.example,assigned,2024-02-14,2027-02-14,2024-02-20
+MN-2001,Monitor,Dell P2422H,DP24MON1,jacob.morin@lab.example,assigned,2024-02-14,2027-02-14,2024-02-20
