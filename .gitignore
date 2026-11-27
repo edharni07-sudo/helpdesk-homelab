@@ -1,0 +1,16 @@
+# Never commit passwords, tokens or exported reports from the lab
+*LAB-ONLY*.csv
+*-Report-*.csv
+Intune-Devices-*.csv
+okta_users.csv
+report.csv
+.env
+*.token
+
+# Python
+__pycache__/
+*.pyc
+
+# OS clutter
+.DS_Store
+Thumbs.db
